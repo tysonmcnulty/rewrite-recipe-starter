@@ -13,7 +13,7 @@ plugins {
 }
 
 // Set as appropriate for your organization
-group = "com.yourorg"
+group = "io.github.tysonmcnulty"
 description = "Rewrite recipes."
 
 dependencies {
